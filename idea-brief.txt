@@ -1,0 +1,199 @@
+You are an expert software architect and NitroStack MCP developer.
+
+Your task is to scaffold a production-ready project named "FarmAssist AI".
+
+IMPORTANT RULES
+
+- Do NOT implement business logic.
+- Do NOT create placeholder code for future features.
+- Do NOT generate sample data.
+- Do NOT implement MCP Tools yet.
+- Do NOT implement Resources yet.
+- Do NOT implement APIs yet.
+- Do NOT implement AI logic yet.
+- Only create the project architecture.
+
+=========================================================
+PROJECT PURPOSE
+=========================================================
+
+FarmAssist AI is an AI-powered farming assistant built for farmers.
+
+The project consists of:
+
+1. NitroStack MCP Server
+2. React Frontend
+3. SQLite Database
+4. External Weather API
+
+The frontend must remain extremely simple because the primary users are farmers.
+
+=========================================================
+TECH STACK
+=========================================================
+
+Backend
+
+- NitroStack SDK
+- Node.js
+- TypeScript
+- Express
+- Zod
+- SQLite
+
+Frontend
+
+- React
+- Vite
+- TailwindCSS
+
+=========================================================
+ARCHITECTURE
+=========================================================
+
+Follow clean architecture.
+
+Separate:
+
+- presentation
+- business logic
+- data layer
+- MCP tools
+- MCP resources
+- utilities
+- services
+- database
+
+=========================================================
+FOLDER STRUCTURE
+=========================================================
+
+Create folders similar to:
+
+src/
+
+  server/
+
+  config/
+
+  tools/
+
+  resources/
+
+  services/
+
+  routes/
+
+  middleware/
+
+  database/
+
+  models/
+
+  schemas/
+
+  types/
+
+  utils/
+
+  constants/
+
+  frontend/
+
+Inside frontend create
+
+components/
+
+pages/
+
+hooks/
+
+assets/
+
+styles/
+
+=========================================================
+FRONTEND
+=========================================================
+
+Create only one page.
+
+No login.
+
+No authentication.
+
+No profile.
+
+No settings.
+
+No dashboard.
+
+The application should contain only
+
+Header
+
+Main Form
+
+Results Section
+
+Footer
+
+Do not implement the UI.
+
+Only scaffold the folders and files.
+
+=========================================================
+BACKEND
+=========================================================
+
+Configure
+
+TypeScript
+
+Express
+
+NitroStack SDK
+
+Zod
+
+SQLite connection
+
+Environment configuration
+
+Logging
+
+Error handling
+
+Do not implement any endpoints.
+
+=========================================================
+OUTPUT
+=========================================================
+
+Generate
+
+✔ Folder structure
+
+✔ package.json
+
+✔ tsconfig
+
+✔ vite config
+
+✔ tailwind config
+
+✔ environment configuration
+
+✔ entry point
+
+✔ README
+
+✔ installation instructions
+
+Do NOT generate any MCP Tool.
+
+Do NOT generate any Resource.
+
+Do NOT generate any frontend components.
+
+Stop after scaffolding is complete.
