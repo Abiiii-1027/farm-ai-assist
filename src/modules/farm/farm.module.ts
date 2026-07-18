@@ -1,18 +1,22 @@
-/**
- * FarmAssist Module
- * 
- * Core module for farm management functionality.
- * Registers all farm-related tools, resources, and services.
- */
-
 import { Module } from '@nitrostack/core';
+
 import { DiseaseDiagnosisTools } from './disease-diagnosis.tools.js';
+import { WeatherAnalysisTools } from './weather-analysis.tools.js';
+import { SoilAnalysisTools } from './soil-analysis.tools.js';
+import { CropRecommendationTools } from './crop-recommendation.tools.js';
+import { ReportGenerationTools } from './report-generation.tools.js';
 
 @Module({
   name: 'farm',
-  description: 'FarmAssist - AI-powered farming assistant module',
+  description: 'FarmAssist AI - AI-powered crop diagnosis assistant',
   imports: [],
-  controllers: [DiseaseDiagnosisTools],
+  controllers: [
+    DiseaseDiagnosisTools,
+    WeatherAnalysisTools,
+    SoilAnalysisTools,
+    CropRecommendationTools,
+    ReportGenerationTools
+  ],
   providers: [],
 })
 export class FarmModule {}
